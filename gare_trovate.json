@@ -55,6 +55,17 @@
         "link": "https://www.taekwondoitalia.it/calendario/calendario-eventi/event/792-corso-nazionale-udg-forme-e-freestyle.html"
     },
     {
+        "nome": "INTERREGIONALE Veneto - SCALIGER CUP - Poomsae Formula A - Freestyle - Parataekwondo - (Coppie da comunicare via email) Palazzetto dello Sport\r\nVia dello Sport - Valeggio sul Mincio",
+        "tipo": "Gara",
+        "disciplina": "Poomsae",
+        "data_evento": "2026-11-29",
+        "data_scadenza": "2026-11-29",
+        "luogo": "SCALIGER CUP - Poomsae Formula A - Freestyle - Parataekwondo -",
+        "livello": "Nazionale",
+        "categorie": "Tutte le categorie",
+        "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=925"
+    },
+    {
         "nome": "INTERREGIONALE Veneto - SCALIGER CUP - Poomsae Formula B - cinture nere / poom - Freestyle Palazzetto dello Sport\r\nVia dello Sport - Valeggio sul Mincio",
         "tipo": "Gara",
         "disciplina": "Poomsae",
@@ -121,17 +132,6 @@
         "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=927"
     },
     {
-        "nome": "INTERREGIONALE EMILIA ROMAGNA - JUN-SEN-MASTER gradi bassi - Camp. Reg. Emilia Romagna e regioni vicine Palazzetto dello sport di MELDOLA (FC)\r\nvia IV Novembre 4 - Meldola",
-        "tipo": "Gara",
-        "disciplina": "Kyorugi",
-        "data_evento": "2026-12-06",
-        "data_scadenza": "2026-12-06",
-        "luogo": "Meldola",
-        "livello": "Nazionale",
-        "categorie": "Tutte le categorie",
-        "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=928"
-    },
-    {
         "nome": "INTERREGIONALE EMILIA ROMAGNA - KIDS Campionato Regionale Emilia Romagna e regioni vicine Palazzetto dello Sport di MELDOLA (FC)\r\nvia IV Novembre 4 - Meldola",
         "tipo": "Gara",
         "disciplina": "Kyorugi",
@@ -190,8 +190,8 @@
         "nome": "SCHWABACH OPEN 2027",
         "tipo": "Gara",
         "disciplina": "Kyorugi",
-        "data_evento": "2027-04-24",
-        "data_scadenza": "2027-04-18",
+        "data_evento": "2026-11-20",
+        "data_scadenza": "2026-11-22",
         "luogo": "Da definire",
         "livello": "Internazionale",
         "categorie": "Tutte le categorie",
@@ -279,7 +279,7 @@
         "tipo": "Gara",
         "disciplina": "Kyorugi",
         "data_evento": "2026-12-05",
-        "data_scadenza": "2026-11-27",
+        "data_scadenza": "2026-11-28",
         "luogo": "Da definire",
         "livello": "Internazionale",
         "categorie": "Tutte le categorie",
@@ -312,7 +312,7 @@
         "tipo": "Gara",
         "disciplina": "Kyorugi",
         "data_evento": "2026-12-05",
-        "data_scadenza": "2026-11-27",
+        "data_scadenza": "2026-12-05",
         "luogo": "Da definire",
         "livello": "Internazionale",
         "categorie": "Tutte le categorie",
@@ -323,7 +323,7 @@
         "tipo": "Gara",
         "disciplina": "Poomsae",
         "data_evento": "2026-12-05",
-        "data_scadenza": "2026-11-27",
+        "data_scadenza": "2026-12-05",
         "luogo": "Da definire",
         "livello": "Internazionale",
         "categorie": "Tutte le categorie",
