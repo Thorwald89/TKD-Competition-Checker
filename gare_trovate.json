@@ -55,28 +55,6 @@
         "link": "https://www.taekwondoitalia.it/calendario/calendario-eventi/event/792-corso-nazionale-udg-forme-e-freestyle.html"
     },
     {
-        "nome": "INTERREGIONALE Veneto - SCALIGER CUP - Poomsae Formula A - Freestyle - Parataekwondo - (Coppie da comunicare via email) Palazzetto dello Sport\r\nVia dello Sport - Valeggio sul Mincio",
-        "tipo": "Gara",
-        "disciplina": "Poomsae",
-        "data_evento": "2026-11-29",
-        "data_scadenza": "2026-11-29",
-        "luogo": "SCALIGER CUP - Poomsae Formula A - Freestyle - Parataekwondo -",
-        "livello": "Nazionale",
-        "categorie": "Tutte le categorie",
-        "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=925"
-    },
-    {
-        "nome": "INTERREGIONALE Veneto - SCALIGER CUP - Poomsae Formula B - cinture nere / poom - Freestyle Palazzetto dello Sport\r\nVia dello Sport - Valeggio sul Mincio",
-        "tipo": "Gara",
-        "disciplina": "Poomsae",
-        "data_evento": "2026-11-29",
-        "data_scadenza": "2026-11-29",
-        "luogo": "Freestyle",
-        "livello": "Nazionale",
-        "categorie": "Tutte le categorie",
-        "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=926"
-    },
-    {
         "nome": "INTERREGIONALE EMILIA ROMAGNA -ATTIVITA' LUDICA - KIM&LIU' GIOCO POOMSAE - Beginners-Children Palazzetto dello Sport di MELDOLA (FC)\r\nvia IV Novembre 4 - Meldola",
         "tipo": "Gara",
         "disciplina": "Poomsae",
@@ -132,6 +110,17 @@
         "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=927"
     },
     {
+        "nome": "INTERREGIONALE EMILIA ROMAGNA - JUN-SEN-MASTER gradi bassi - Camp. Reg. Emilia Romagna e regioni vicine Palazzetto dello sport di MELDOLA (FC)\r\nvia IV Novembre 4 - Meldola",
+        "tipo": "Gara",
+        "disciplina": "Kyorugi",
+        "data_evento": "2026-12-06",
+        "data_scadenza": "2026-12-06",
+        "luogo": "Meldola",
+        "livello": "Nazionale",
+        "categorie": "Tutte le categorie",
+        "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=928"
+    },
+    {
         "nome": "INTERREGIONALE EMILIA ROMAGNA - KIDS Campionato Regionale Emilia Romagna e regioni vicine Palazzetto dello Sport di MELDOLA (FC)\r\nvia IV Novembre 4 - Meldola",
         "tipo": "Gara",
         "disciplina": "Kyorugi",
@@ -152,17 +141,6 @@
         "livello": "Nazionale",
         "categorie": "Tutte le categorie",
         "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=898"
-    },
-    {
-        "nome": "CZECH OPEN POOMSAE 2026",
-        "tipo": "Gara",
-        "disciplina": "Poomsae",
-        "data_evento": "2026-11-03",
-        "data_scadenza": "2026-12-02",
-        "luogo": "Da definire",
-        "livello": "Internazionale",
-        "categorie": "Tutte le categorie",
-        "link": "https://tkdregistrace.cz/"
     },
     {
         "nome": "NTU OPEN - VOLLKONTAKT EVENT 2027",
@@ -209,50 +187,6 @@
         "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=cBILunTCbttkBSf87BbXAJ4UcZos9t6kcL2%2fcMUa0YY%3d"
     },
     {
-        "nome": "DTU FINAL 7  INT. SACHSEN-ANHALT CUP",
-        "tipo": "Gara",
-        "disciplina": "Kyorugi",
-        "data_evento": "2026-11-21",
-        "data_scadenza": "2026-11-21",
-        "luogo": "ANHALT CUP City TUSA",
-        "livello": "Internazionale",
-        "categorie": "Tutte le categorie",
-        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=sX6DjvVytEJNmXPcKuackXr5yUR2sMPITcCRXTj9qZg%3d"
-    },
-    {
-        "nome": "KLAIPEDA OPEN 2026",
-        "tipo": "Gara",
-        "disciplina": "Kyorugi",
-        "data_evento": "2026-11-21",
-        "data_scadenza": "2026-11-21",
-        "luogo": "Da definire",
-        "livello": "Internazionale",
-        "categorie": "Tutte le categorie",
-        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=ppAG4qpPQ5Da%2fzyhLAJSizpq7NqCSODiU0mN10G7lRs%3d"
-    },
-    {
-        "nome": "SILBERBERG OPEN 2026 KYORUGI",
-        "tipo": "Gara",
-        "disciplina": "Kyorugi",
-        "data_evento": "2026-11-21",
-        "data_scadenza": "2026-11-21",
-        "luogo": "Da definire",
-        "livello": "Internazionale",
-        "categorie": "Tutte le categorie",
-        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=nblACoFNpFaN2YXGOvhKml2rjrMPce2sX85bmci6khU%3d"
-    },
-    {
-        "nome": "SILBERBERG OPEN 2026 POOMSAE",
-        "tipo": "Gara",
-        "disciplina": "Poomsae",
-        "data_evento": "2026-11-21",
-        "data_scadenza": "2026-11-21",
-        "luogo": "Da definire",
-        "livello": "Internazionale",
-        "categorie": "Tutte le categorie",
-        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=seUxntqlovU3e590sKvXK%2f0RlNFFmkHSnc6qE04qGFg%3d"
-    },
-    {
         "nome": "MISTRZOSTWA WOJEWÓDZTWA LUBELSKIEGO/SONGO CUP",
         "tipo": "Gara",
         "disciplina": "Kyorugi",
@@ -279,7 +213,7 @@
         "tipo": "Gara",
         "disciplina": "Kyorugi",
         "data_evento": "2026-12-05",
-        "data_scadenza": "2026-11-28",
+        "data_scadenza": "2026-12-05",
         "luogo": "Da definire",
         "livello": "Internazionale",
         "categorie": "Tutte le categorie",
@@ -367,7 +301,7 @@
         "tipo": "Gara",
         "disciplina": "Kyorugi",
         "data_evento": "2026-12-12",
-        "data_scadenza": "2026-11-28",
+        "data_scadenza": "2026-12-12",
         "luogo": "Da definire",
         "livello": "Internazionale",
         "categorie": "Tutte le categorie",
@@ -378,7 +312,7 @@
         "tipo": "Gara",
         "disciplina": "Poomsae",
         "data_evento": "2026-12-12",
-        "data_scadenza": "2026-11-28",
+        "data_scadenza": "2026-12-12",
         "luogo": "Da definire",
         "livello": "Internazionale",
         "categorie": "Tutte le categorie",
