@@ -1,14 +1,36 @@
 [
     {
-        "nome": "FITA Corso Nazionale UDG Forme e Freestyle Centro Preparazione Olimpica \\\"Bruno Zauli\\\"",
+        "nome": "INTERREGIONALE TROFEO VOLUMNIA PERUGIA COMBATTIMENTO JUNIORES - Parataekwondo PALABARTON PERUGIA - Perugia",
         "tipo": "Gara",
-        "disciplina": "Poomsae",
-        "data_evento": "2026-12-20",
-        "data_scadenza": "2026-12-11",
-        "luogo": "Da definire",
+        "disciplina": "Kyorugi",
+        "data_evento": "2027-01-31",
+        "data_scadenza": "2027-01-31",
+        "luogo": "Parataekwondo PALABARTON PERUGIA - Perugia",
         "livello": "Nazionale",
         "categorie": "Tutte le categorie",
-        "link": "https://www.taekwondoitalia.it/calendario/calendario-eventi/event/792-corso-nazionale-udg-forme-e-freestyle.html"
+        "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=947"
+    },
+    {
+        "nome": "INTERREGIONALE Umbria - TROFEO VOLUMNIA PERUGIA COMBATTIMENTO BEGINNERS - CHILDREN - KIDS - CADETTI (esclusi rosse/poom) PALABARTON PERUGIA - Perugia",
+        "tipo": "Gara",
+        "disciplina": "Kyorugi",
+        "data_evento": "2027-01-31",
+        "data_scadenza": "2027-01-31",
+        "luogo": "TROFEO VOLUMNIA PERUGIA COMBATTIMENTO BEGINNERS - CHILDREN - KIDS - CADETTI",
+        "livello": "Nazionale",
+        "categorie": "Tutte le categorie",
+        "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=945"
+    },
+    {
+        "nome": "INTERREGIONALE Umbria - TROFEO VOLUMNIA PERUGIA COMBATTIMENTO CADETTI (rosse/poom) PALABARTON PERUGIA - Perugia",
+        "tipo": "Gara",
+        "disciplina": "Kyorugi",
+        "data_evento": "2027-01-31",
+        "data_scadenza": "2027-01-31",
+        "luogo": "TROFEO VOLUMNIA PERUGIA COMBATTIMENTO CADETTI",
+        "livello": "Nazionale",
+        "categorie": "Tutte le categorie",
+        "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=948"
     },
     {
         "nome": "20TH HEREYA OPEN (KYORUGI)",
