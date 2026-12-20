@@ -1,5 +1,16 @@
 [
     {
+        "nome": "INTERREGIONALE TROFEO VOLUMNIA PERUGIA COMBATTIMENTO JUNIORES - Parataekwondo PALABARTON PERUGIA - Perugia",
+        "tipo": "Gara",
+        "disciplina": "Kyorugi",
+        "data_evento": "2027-01-31",
+        "data_scadenza": "2027-01-31",
+        "luogo": "Parataekwondo PALABARTON PERUGIA - Perugia",
+        "livello": "Nazionale",
+        "categorie": "Tutte le categorie",
+        "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=947"
+    },
+    {
         "nome": "INTERREGIONALE Umbria - TROFEO VOLUMNIA PERUGIA COMBATTIMENTO CADETTI (rosse/poom) PALABARTON PERUGIA - Perugia",
         "tipo": "Gara",
         "disciplina": "Kyorugi",
@@ -20,28 +31,6 @@
         "livello": "Internazionale",
         "categorie": "Tutte le categorie",
         "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=S0ijPUCEAlbDfsxPUMQd9P5qB0QvlozAXyiHhfBRamg%3d"
-    },
-    {
-        "nome": "JARKKO MÄKINEN MEMORIAL OPEN 2026 KYORUGI",
-        "tipo": "Gara",
-        "disciplina": "Kyorugi",
-        "data_evento": "2026-12-12",
-        "data_scadenza": "2026-12-12",
-        "luogo": "Da definire",
-        "livello": "Internazionale",
-        "categorie": "Tutte le categorie",
-        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=aM19zHg%2bOSRuEerE1ofnnDRQulutKnTQtqdkOxh1MC4%3d"
-    },
-    {
-        "nome": "JARKKO MÄKINEN MEMORIAL OPEN 2026 POOMSAE",
-        "tipo": "Gara",
-        "disciplina": "Poomsae",
-        "data_evento": "2026-12-12",
-        "data_scadenza": "2026-12-12",
-        "luogo": "Da definire",
-        "livello": "Internazionale",
-        "categorie": "Tutte le categorie",
-        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=2USbYRImqTs2TBbfT830pmn65Yo%2byeL3dXdOMMhF%2fOI%3d"
     },
     {
         "nome": "20TH HEREYA OPEN (POOMSAE)",
@@ -108,6 +97,17 @@
         "livello": "Internazionale",
         "categorie": "Tutte le categorie",
         "link": "https://worldtkd.simplycompete.com/eventDetails/11f1f220-88a0-070c-bd6e-02fffc8655e3/1"
+    },
+    {
+        "nome": "5TH YELLOW-SEA CUP OPEN INTERNATIONAL POOMSAE CHAMPIONSHIP",
+        "tipo": "Gara",
+        "disciplina": "Poomsae",
+        "data_evento": "2027-01-31",
+        "data_scadenza": "2027-01-27",
+        "luogo": "SEA CUP OPEN INTERNATIONAL POOMSAE CHAMPIONSHIP City Budapest",
+        "livello": "Internazionale",
+        "categorie": "Tutte le categorie",
+        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=iJMzRIhISId2THjH3SXphNzYsCoCQerKMscciDfwN9A%3d"
     },
     {
         "nome": "OPEN POOMSAE 2027",
