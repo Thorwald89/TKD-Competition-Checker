@@ -11,6 +11,17 @@
         "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=947"
     },
     {
+        "nome": "INTERREGIONALE Umbria - TROFEO VOLUMNIA PERUGIA COMBATTIMENTO BEGINNERS - CHILDREN - KIDS - CADETTI (esclusi rosse/poom) PALABARTON PERUGIA - Perugia",
+        "tipo": "Gara",
+        "disciplina": "Kyorugi",
+        "data_evento": "2027-01-31",
+        "data_scadenza": "2027-01-31",
+        "luogo": "TROFEO VOLUMNIA PERUGIA COMBATTIMENTO BEGINNERS - CHILDREN - KIDS - CADETTI",
+        "livello": "Nazionale",
+        "categorie": "Tutte le categorie",
+        "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=945"
+    },
+    {
         "nome": "INTERREGIONALE Umbria - TROFEO VOLUMNIA PERUGIA COMBATTIMENTO CADETTI (rosse/poom) PALABARTON PERUGIA - Perugia",
         "tipo": "Gara",
         "disciplina": "Kyorugi",
@@ -22,26 +33,26 @@
         "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=948"
     },
     {
-        "nome": "20TH HEREYA OPEN (KYORUGI)",
+        "nome": "INTERNATIONALE NORDIC-OPEN 2027",
         "tipo": "Gara",
         "disciplina": "Kyorugi",
-        "data_evento": "2026-12-12",
-        "data_scadenza": "2026-12-13",
+        "data_evento": "2026-12-15",
+        "data_scadenza": "2026-12-18",
         "luogo": "Da definire",
         "livello": "Internazionale",
         "categorie": "Tutte le categorie",
-        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=S0ijPUCEAlbDfsxPUMQd9P5qB0QvlozAXyiHhfBRamg%3d"
+        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=5XY%2ff8JbH1ViqYxLNglBaaeY8a8RzXPHWqDgf88NPOo%3d"
     },
     {
-        "nome": "20TH HEREYA OPEN (POOMSAE)",
+        "nome": "INTERNATIONALER SCHLESWIG-HOLSTEIN CUP 2027",
         "tipo": "Gara",
-        "disciplina": "Poomsae",
-        "data_evento": "2026-12-13",
-        "data_scadenza": "2026-12-13",
+        "disciplina": "Kyorugi",
+        "data_evento": "2026-12-15",
+        "data_scadenza": "2026-12-18",
         "luogo": "Da definire",
         "livello": "Internazionale",
         "categorie": "Tutte le categorie",
-        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=0V1CaMTKCj3nexaynOXyX4eGXksldIn%2bcShfhqOTS7k%3d"
+        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=zTiDKAyfUKgWnOv5Vf3Nq%2fDP43gWqMbJ90ykZHtcOD8%3d"
     },
     {
         "nome": "DEUTSCHER JUGENDCUP POOMSAE 2027",
