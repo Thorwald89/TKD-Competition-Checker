@@ -1,14 +1,14 @@
 [
     {
-        "nome": "INTERREGIONALE Umbria - TROFEO VOLUMNIA PERUGIA COMBATTIMENTO BEGINNERS - CHILDREN - KIDS - CADETTI (esclusi rosse/poom) PALABARTON PERUGIA - Perugia",
+        "nome": "INTERREGIONALE TROFEO VOLUMNIA PERUGIA COMBATTIMENTO JUNIORES - Parataekwondo PALABARTON PERUGIA - Perugia",
         "tipo": "Gara",
         "disciplina": "Kyorugi",
         "data_evento": "2027-01-31",
         "data_scadenza": "2027-01-31",
-        "luogo": "TROFEO VOLUMNIA PERUGIA COMBATTIMENTO BEGINNERS - CHILDREN - KIDS - CADETTI",
+        "luogo": "Parataekwondo PALABARTON PERUGIA - Perugia",
         "livello": "Nazionale",
         "categorie": "Tutte le categorie",
-        "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=945"
+        "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=947"
     },
     {
         "nome": "INTERREGIONALE Umbria - TROFEO VOLUMNIA PERUGIA COMBATTIMENTO CADETTI (rosse/poom) PALABARTON PERUGIA - Perugia",
@@ -22,26 +22,15 @@
         "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=948"
     },
     {
-        "nome": "INTERNATIONALE NORDIC-OPEN 2027",
+        "nome": "INTERREGIONALE Veneto - 5° TROFEO GIOVANI LEONI - Cadets (solo rosse - poom) Pala Antenore\r\nPiazzale Azzurri D'Italia 9\r\n35134 Padova - Padova",
         "tipo": "Gara",
         "disciplina": "Kyorugi",
-        "data_evento": "2026-12-15",
-        "data_scadenza": "2026-12-18",
-        "luogo": "Da definire",
-        "livello": "Internazionale",
+        "data_evento": "2027-01-31",
+        "data_scadenza": "2027-01-31",
+        "luogo": "Cadets",
+        "livello": "Nazionale",
         "categorie": "Tutte le categorie",
-        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=5XY%2ff8JbH1ViqYxLNglBaaeY8a8RzXPHWqDgf88NPOo%3d"
-    },
-    {
-        "nome": "INTERNATIONALER SCHLESWIG-HOLSTEIN CUP 2027",
-        "tipo": "Gara",
-        "disciplina": "Kyorugi",
-        "data_evento": "2026-12-15",
-        "data_scadenza": "2026-12-18",
-        "luogo": "Da definire",
-        "livello": "Internazionale",
-        "categorie": "Tutte le categorie",
-        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=zTiDKAyfUKgWnOv5Vf3Nq%2fDP43gWqMbJ90ykZHtcOD8%3d"
+        "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=940"
     },
     {
         "nome": "DEUTSCHER JUGENDCUP POOMSAE 2027",
@@ -143,6 +132,17 @@
         "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=0AnhkvxXixZDC2RYJGRcfiodU6zBP9Pv9pJc1fVXnRI%3d"
     },
     {
+        "nome": "INTERNATIONALE NORDIC-OPEN 2027",
+        "tipo": "Gara",
+        "disciplina": "Kyorugi",
+        "data_evento": "2027-02-13",
+        "data_scadenza": "2027-01-30",
+        "luogo": "Da definire",
+        "livello": "Internazionale",
+        "categorie": "Tutte le categorie",
+        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=5XY%2ff8JbH1ViqYxLNglBaaeY8a8RzXPHWqDgf88NPOo%3d"
+    },
+    {
         "nome": "NTU OPEN - VOLLKONTAKT EVENT 2027",
         "tipo": "Gara",
         "disciplina": "Kyorugi",
@@ -207,5 +207,16 @@
         "livello": "Internazionale",
         "categorie": "Tutte le categorie",
         "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=qfNUMhWs9wsELpe5nVLECPjeHkgImS%2bV6eEoVpnuLl4%3d"
+    },
+    {
+        "nome": "INTERNATIONALER SCHLESWIG-HOLSTEIN CUP 2027",
+        "tipo": "Gara",
+        "disciplina": "Kyorugi",
+        "data_evento": "2027-11-20",
+        "data_scadenza": "2027-11-06",
+        "luogo": "Da definire",
+        "livello": "Internazionale",
+        "categorie": "Tutte le categorie",
+        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=zTiDKAyfUKgWnOv5Vf3Nq%2fDP43gWqMbJ90ykZHtcOD8%3d"
     }
 ]
