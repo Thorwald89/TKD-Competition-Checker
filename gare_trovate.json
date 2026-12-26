@@ -11,6 +11,17 @@
         "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=947"
     },
     {
+        "nome": "INTERREGIONALE Umbria - TROFEO VOLUMNIA PERUGIA COMBATTIMENTO BEGINNERS - CHILDREN - KIDS - CADETTI (esclusi rosse/poom) PALABARTON PERUGIA - Perugia",
+        "tipo": "Gara",
+        "disciplina": "Kyorugi",
+        "data_evento": "2027-01-31",
+        "data_scadenza": "2027-01-31",
+        "luogo": "TROFEO VOLUMNIA PERUGIA COMBATTIMENTO BEGINNERS - CHILDREN - KIDS - CADETTI",
+        "livello": "Nazionale",
+        "categorie": "Tutte le categorie",
+        "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=945"
+    },
+    {
         "nome": "INTERREGIONALE Umbria - TROFEO VOLUMNIA PERUGIA COMBATTIMENTO CADETTI (rosse/poom) PALABARTON PERUGIA - Perugia",
         "tipo": "Gara",
         "disciplina": "Kyorugi",
@@ -20,6 +31,17 @@
         "livello": "Nazionale",
         "categorie": "Tutte le categorie",
         "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=948"
+    },
+    {
+        "nome": "INTERREGIONALE Veneto - 5° TROFEO GIOVANI LEONI - Beginners - Children - Kids - Cadets (fino a cintura blu) Pala Antenore \r\nPiazzale Azzurri D' Italia, 9\r\n35134 Padova - Padova",
+        "tipo": "Gara",
+        "disciplina": "Kyorugi",
+        "data_evento": "2027-01-31",
+        "data_scadenza": "2027-01-31",
+        "luogo": "Beginners - Children - Kids - Cadets",
+        "livello": "Nazionale",
+        "categorie": "Tutte le categorie",
+        "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=939"
     },
     {
         "nome": "INTERREGIONALE Veneto - 5° TROFEO GIOVANI LEONI - Cadets (solo rosse - poom) Pala Antenore\r\nPiazzale Azzurri D'Italia 9\r\n35134 Padova - Padova",
