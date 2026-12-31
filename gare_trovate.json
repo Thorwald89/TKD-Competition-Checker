@@ -1,5 +1,16 @@
 [
     {
+        "nome": "INTERREGIONALE TROFEO VOLUMNIA PERUGIA COMBATTIMENTO JUNIORES - Parataekwondo PALABARTON PERUGIA - Perugia",
+        "tipo": "Gara",
+        "disciplina": "Kyorugi",
+        "data_evento": "2027-01-31",
+        "data_scadenza": "2027-01-31",
+        "luogo": "Parataekwondo PALABARTON PERUGIA - Perugia",
+        "livello": "Nazionale",
+        "categorie": "Tutte le categorie",
+        "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=947"
+    },
+    {
         "nome": "INTERREGIONALE Umbria - TROFEO VOLUMNIA PERUGIA COMBATTIMENTO CADETTI (rosse/poom) PALABARTON PERUGIA - Perugia",
         "tipo": "Gara",
         "disciplina": "Kyorugi",
@@ -9,17 +20,6 @@
         "livello": "Nazionale",
         "categorie": "Tutte le categorie",
         "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=948"
-    },
-    {
-        "nome": "INTERREGIONALE Veneto - 5° TROFEO GIOVANI LEONI - Beginners - Children - Kids - Cadets (fino a cintura blu) Pala Antenore \r\nPiazzale Azzurri D' Italia, 9\r\n35134 Padova - Padova",
-        "tipo": "Gara",
-        "disciplina": "Kyorugi",
-        "data_evento": "2027-01-31",
-        "data_scadenza": "2027-01-31",
-        "luogo": "Beginners - Children - Kids - Cadets",
-        "livello": "Nazionale",
-        "categorie": "Tutte le categorie",
-        "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=939"
     },
     {
         "nome": "INTERREGIONALE Veneto - 5° TROFEO GIOVANI LEONI - Cadets (solo rosse - poom) Pala Antenore\r\nPiazzale Azzurri D'Italia 9\r\n35134 Padova - Padova",
@@ -33,59 +33,15 @@
         "link": "https://www.taekwondoitalia.it/calendario/eventi-area-riservata/dettaglio.html?id=940"
     },
     {
-        "nome": "9TH INTERNATIONAL FALCON CUP 2027",
+        "nome": "24TH GALEB BELGRADE TROPHY - SERBIA OPEN 2027",
         "tipo": "Gara",
         "disciplina": "Kyorugi",
-        "data_evento": "2026-12-25",
-        "data_scadenza": "2026-12-26",
+        "data_evento": "2027-02-27",
+        "data_scadenza": "2027-02-28",
         "luogo": "Da definire",
         "livello": "Internazionale",
         "categorie": "Tutte le categorie",
-        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=S8oM6mUTLOvJZ7ZH4p0srhl4ajoI%2fxc3PHVetpWYi%2bM%3d"
-    },
-    {
-        "nome": "FALCON CUP 2027 POOMSAE & PARAPOOMSAE",
-        "tipo": "Gara",
-        "disciplina": "Poomsae",
-        "data_evento": "2026-12-25",
-        "data_scadenza": "2026-12-26",
-        "luogo": "Da definire",
-        "livello": "Internazionale",
-        "categorie": "Tutte le categorie",
-        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=KBYuHfa7HKq54SQ89D2MpOmktnF1mkYJ4I%2bjh0vyLzo%3d"
-    },
-    {
-        "nome": "STAR CUP 2027 , SLOVAK LEAGUE SATKD - KYORUGI",
-        "tipo": "Gara",
-        "disciplina": "Kyorugi",
-        "data_evento": "2026-12-25",
-        "data_scadenza": "2026-12-26",
-        "luogo": "KYORUGI",
-        "livello": "Internazionale",
-        "categorie": "Tutte le categorie",
-        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=bLFmjCJRDWyrBO8sAB80S1P6Fo%2fNfWteRfH6RDQdhvk%3d"
-    },
-    {
-        "nome": "CASSOVIA OPEN 2027",
-        "tipo": "Gara",
-        "disciplina": "Kyorugi",
-        "data_evento": "2026-12-25",
-        "data_scadenza": "2026-12-26",
-        "luogo": "Da definire",
-        "livello": "Internazionale",
-        "categorie": "Tutte le categorie",
-        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=H1qvaxf%2fif3fpCfMq3gZfgi5R%2fMdAzWmB9myvLJcHfk%3d"
-    },
-    {
-        "nome": "KOREAN AMBASSADOR´S CUP & BRATISLAVA OPEN 2027",
-        "tipo": "Gara",
-        "disciplina": "Kyorugi",
-        "data_evento": "2026-12-25",
-        "data_scadenza": "2026-12-26",
-        "luogo": "Da definire",
-        "livello": "Internazionale",
-        "categorie": "Tutte le categorie",
-        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=neixeI2Vgj1gByoIJCz74q9nRRnfep98KzIfoGA3YdA%3d"
+        "link": "https://worldtkd.simplycompete.com/eventDetails/11f1f7af-d70f-2f18-85d2-02ffc65759a1/1"
     },
     {
         "nome": "DEUTSCHER JUGENDCUP POOMSAE 2027",
@@ -165,6 +121,28 @@
         "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=1b4f14uVZTpZS6v1ofX3amQwdP8V5TaVzjrwPmdp1Xs%3d"
     },
     {
+        "nome": "9TH INTERNATIONAL FALCON CUP 2027",
+        "tipo": "Gara",
+        "disciplina": "Kyorugi",
+        "data_evento": "2027-02-06",
+        "data_scadenza": "2027-02-03",
+        "luogo": "Da definire",
+        "livello": "Internazionale",
+        "categorie": "Tutte le categorie",
+        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=S8oM6mUTLOvJZ7ZH4p0srhl4ajoI%2fxc3PHVetpWYi%2bM%3d"
+    },
+    {
+        "nome": "FALCON CUP 2027 POOMSAE & PARAPOOMSAE",
+        "tipo": "Gara",
+        "disciplina": "Poomsae",
+        "data_evento": "2027-02-07",
+        "data_scadenza": "2027-02-03",
+        "luogo": "Da definire",
+        "livello": "Internazionale",
+        "categorie": "Tutte le categorie",
+        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=KBYuHfa7HKq54SQ89D2MpOmktnF1mkYJ4I%2bjh0vyLzo%3d"
+    },
+    {
         "nome": "GOLDEN ROOF OPEN KYORUGI 2027",
         "tipo": "Gara",
         "disciplina": "Kyorugi",
@@ -220,6 +198,17 @@
         "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=3BBy1TwGrQVZC1ix16YC35WDZ7P%2fyBgPXlLJKF5saEA%3d"
     },
     {
+        "nome": "STAR CUP 2027 , SLOVAK LEAGUE SATKD - KYORUGI",
+        "tipo": "Gara",
+        "disciplina": "Kyorugi",
+        "data_evento": "2027-04-10",
+        "data_scadenza": "2027-04-07",
+        "luogo": "KYORUGI City Kosice",
+        "livello": "Internazionale",
+        "categorie": "Tutte le categorie",
+        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=bLFmjCJRDWyrBO8sAB80S1P6Fo%2fNfWteRfH6RDQdhvk%3d"
+    },
+    {
         "nome": "14. KAISERWINKL ASKÖ OPEN",
         "tipo": "Gara",
         "disciplina": "Kyorugi",
@@ -251,6 +240,28 @@
         "livello": "Internazionale",
         "categorie": "Tutte le categorie",
         "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=YEbanud4uqW9KAvOGleUd2bJQXHTCIusCDTv5uYPSkM%3d"
+    },
+    {
+        "nome": "CASSOVIA OPEN 2027",
+        "tipo": "Gara",
+        "disciplina": "Kyorugi",
+        "data_evento": "2027-05-08",
+        "data_scadenza": "2027-05-05",
+        "luogo": "Da definire",
+        "livello": "Internazionale",
+        "categorie": "Tutte le categorie",
+        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=H1qvaxf%2fif3fpCfMq3gZfgi5R%2fMdAzWmB9myvLJcHfk%3d"
+    },
+    {
+        "nome": "KOREAN AMBASSADOR´S CUP & BRATISLAVA OPEN 2027",
+        "tipo": "Gara",
+        "disciplina": "Kyorugi",
+        "data_evento": "2027-06-12",
+        "data_scadenza": "2027-06-09",
+        "luogo": "Da definire",
+        "livello": "Internazionale",
+        "categorie": "Tutte le categorie",
+        "link": "https://www.tpss2021.eu/CheckTournament.aspx?Code=neixeI2Vgj1gByoIJCz74q9nRRnfep98KzIfoGA3YdA%3d"
     },
     {
         "nome": "SAN MARINO OPEN 2027",
